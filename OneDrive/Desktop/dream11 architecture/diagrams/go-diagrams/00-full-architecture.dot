@@ -1,0 +1,139 @@
+digraph root {
+	fontcolor="#2D3436";
+	fontname="Sans-Serif";
+	fontsize=13;
+	label="Dream11 — Full Architecture (Combined HLD)";
+	nodesep=0.6;
+	pad=2;
+	rankdir=TB;
+	ranksep=0.75;
+	splines=ortho;
+	uzgbbyrk->lpnkfulz[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	kvkxzbmv->pvekvehf[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	hovclyow->bprfdolh[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	cajdjsrd->rozkipba[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	sjujxken->ducchiwv[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	ducchiwv->tsdqqpoo[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	bprfdolh->cajdjsrd[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	bprfdolh->ducchiwv[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	rmqzutzs->yxtwtoau[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	nrmivygi->pvekvehf[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	mdtonnfr->lpnkfulz[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	crgkkznt->gospeneq[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	cajdjsrd->bqljyjbq[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	uatphamb->rmqzutzs[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	krgkeksq->rozkipba[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	pvekvehf->ducchiwv[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	peiyhlmu->bqljyjbq[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	gospeneq->cajdjsrd[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	nrmivygi->uzgbbyrk[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	bprfdolh->rywjrcqr[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	bprfdolh->muajjdnk[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	bprfdolh->lpnkfulz[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	cajdjsrd->ducchiwv[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	rozkipba->nrmivygi[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	ducchiwv->kvkxzbmv[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	feqsyrcx->hovclyow[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	bprfdolh->krgkeksq[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	bqljyjbq->crgkkznt[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	yxtwtoau->nrmivygi[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	subgraph "cluster_contest-plane" {
+	bgcolor="#E5F5FD";
+	fontcolor="#2D3436";
+	fontname="Sans-Serif";
+	fontsize=12;
+	label="3. Contest Inventory &amp; Join";
+	labeljust=l;
+	pencolor="#AEB6BE";
+	shape=box;
+	style=rounded;
+	bqljyjbq [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/database/rds.png", imagescale=true, label="VoltDB
+join truth", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	crgkkznt [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/analytics/emr.png", imagescale=true, label="Spark
+(contest cache)", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	gospeneq [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/database/elasticache.png", imagescale=true, label="Aerospike
+seeded keys", labelloc=b, shape=none, style=rounded, width=1.4 ];
+
+}
+;
+	subgraph "cluster_score-plane" {
+	bgcolor="#E5F5FD";
+	fontcolor="#2D3436";
+	fontname="Sans-Serif";
+	fontsize=12;
+	label="4. Live Scoring &amp; Leaderboard";
+	labeljust=l;
+	pencolor="#AEB6BE";
+	shape=box;
+	style=rounded;
+	mdtonnfr [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/database/elasticache.png", imagescale=true, label="Local Redis", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	nrmivygi [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/analytics/emr.png", imagescale=true, label="Spark
+score+salt", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	rozkipba [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/storage/simple-storage-service-s3.png", imagescale=true, label="S3
+teams/joins", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	uzgbbyrk [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/database/dynamodb.png", imagescale=true, label="Cassandra
+leaderboard", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	yxtwtoau [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/analytics/managed-streaming-for-kafka.png", imagescale=true, label=Kafka, labelloc=b, shape=none, style=rounded, width=1.4 ];
+
+}
+;
+	subgraph "cluster_wallet-plane" {
+	bgcolor="#E5F5FD";
+	fontcolor="#2D3436";
+	fontname="Sans-Serif";
+	fontsize=12;
+	label="5. Wallet &amp; Ledger";
+	labeljust=l;
+	pencolor="#AEB6BE";
+	shape=box;
+	style=rounded;
+	kvkxzbmv [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/database/rds.png", imagescale=true, label=Outbox, labelloc=b, shape=none, style=rounded, width=1.4 ];
+	pvekvehf [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/analytics/managed-streaming-for-kafka.png", imagescale=true, label="Events
+Kafka/SQS", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	tsdqqpoo [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/database/rds.png", imagescale=true, label="Ledger DB", labelloc=b, shape=none, style=rounded, width=1.4 ];
+
+}
+;
+	subgraph cluster_domain {
+	bgcolor="#E5F5FD";
+	fontcolor="#2D3436";
+	fontname="Sans-Serif";
+	fontsize=12;
+	label="2. Domain Services";
+	labeljust=l;
+	pencolor="#AEB6BE";
+	shape=box;
+	style=rounded;
+	cajdjsrd [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/compute/ec2.png", imagescale=true, label="Contest Service", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	ducchiwv [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/compute/ec2.png", imagescale=true, label="Wallet Service", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	krgkeksq [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/compute/ec2.png", imagescale=true, label="Team Service", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	lpnkfulz [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/compute/ec2.png", imagescale=true, label="Leaderboard API", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	muajjdnk [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/compute/ec2.png", imagescale=true, label="Match / Lineup", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	peiyhlmu [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/compute/ec2.png", imagescale=true, label="CGE /
+Contest-Gen", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	rmqzutzs [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/compute/ec2.png", imagescale=true, label="Fantasy Point", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	rywjrcqr [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/compute/ec2.png", imagescale=true, label="User / Auth", labelloc=b, shape=none, style=rounded, width=1.4 ];
+
+}
+;
+	subgraph cluster_edge {
+	bgcolor="#E5F5FD";
+	fontcolor="#2D3436";
+	fontname="Sans-Serif";
+	fontsize=12;
+	label="1. Edge";
+	labeljust=l;
+	pencolor="#AEB6BE";
+	shape=box;
+	style=rounded;
+	bprfdolh [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/network/elastic-load-balancing.png", imagescale=true, label="API Gateway", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	feqsyrcx [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/generic/device/mobile.png", imagescale=true, label="Client
+Mobile / Web", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	hovclyow [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/network/cloudfront.png", imagescale=true, label="CDN / Edge", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	sjujxken [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/network/api-gateway.png", imagescale=true, label="Payment GW", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	uatphamb [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/generic/blank/blank.png", imagescale=true, label="Match Feed", labelloc=b, shape=none, style=rounded, width=1.4 ];
+
+}
+;
+
+}

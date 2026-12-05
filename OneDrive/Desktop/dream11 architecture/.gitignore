@@ -1,0 +1,13 @@
+# go-diagrams copies icon assets next to DOT/PNG — keep diagrams, drop bulky duplicates if regenerated
+diagrams/go-diagrams/assets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Go
+diagrams/bin/
+*.exe

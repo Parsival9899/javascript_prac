@@ -1,0 +1,57 @@
+digraph root {
+	fontcolor="#2D3436";
+	fontname="Sans-Serif";
+	fontsize=13;
+	label="Dream11 HLD — Contest Inventory &amp; Join";
+	nodesep=0.6;
+	pad=2;
+	rankdir=LR;
+	ranksep=0.75;
+	splines=ortho;
+	yxhfywmh->schvboxb[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	schvboxb->qmvnodzt[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	lwgvjosr->qmvnodzt[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	qmvnodzt->tuqhadfc[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	qmvnodzt->kgcqatnp[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	ekwnerpr->cjylzsgy[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	cjylzsgy->kgcqatnp[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	kgcqatnp->yxhfywmh[ color="#7B8894", dir=forward, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13 ];
+	subgraph cluster_inventory {
+	bgcolor="#E5F5FD";
+	fontcolor="#2D3436";
+	fontname="Sans-Serif";
+	fontsize=12;
+	label="Inventory Pipeline";
+	labeljust=l;
+	pencolor="#AEB6BE";
+	shape=box;
+	style=rounded;
+	cjylzsgy [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/compute/ec2.png", imagescale=true, label="Contest-Gen", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	ekwnerpr [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/compute/ec2.png", imagescale=true, label=CGE, labelloc=b, shape=none, style=rounded, width=1.4 ];
+	kgcqatnp [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/database/rds.png", imagescale=true, label="VoltDB
+(join truth)", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	schvboxb [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/database/elasticache.png", imagescale=true, label="Aerospike
+(seeded keys)", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	yxhfywmh [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/analytics/emr.png", imagescale=true, label="Spark
+Streaming", labelloc=b, shape=none, style=rounded, width=1.4 ];
+
+}
+;
+	subgraph cluster_join {
+	bgcolor="#E5F5FD";
+	fontcolor="#2D3436";
+	fontname="Sans-Serif";
+	fontsize=12;
+	label="Join Path";
+	labeljust=l;
+	pencolor="#AEB6BE";
+	shape=box;
+	style=rounded;
+	lwgvjosr [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/generic/device/mobile.png", imagescale=true, label=Client, labelloc=b, shape=none, style=rounded, width=1.4 ];
+	qmvnodzt [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/compute/ec2.png", imagescale=true, label="Contest API", labelloc=b, shape=none, style=rounded, width=1.4 ];
+	tuqhadfc [ fixedsize=true, fontcolor="#2D3436", fontname="Sans-Serif", fontsize=13, height=2.1999999999999997, image="assets/aws/compute/ec2.png", imagescale=true, label="Wallet Hold", labelloc=b, shape=none, style=rounded, width=1.4 ];
+
+}
+;
+
+}
